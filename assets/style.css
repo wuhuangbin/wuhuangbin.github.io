@@ -72,6 +72,23 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
 }
 
 
+/* Header layout */
+.site-header .header-main {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+}
+
+.header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Header profile photo */
 .site-header .header-main .header-photo {
   flex: 0 0 225px;
   width: 225px;
@@ -93,8 +110,12 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
   margin-top: 6px;
 }
 
-
+/* Mobile layout */
 @media (max-width: 600px) {
+  .site-header .header-main {
+    gap: 15px;
+  }
+
   .site-header .header-main .header-photo {
     flex: 0 0 165px;
     width: 165px;
