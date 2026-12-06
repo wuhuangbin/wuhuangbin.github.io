@@ -99,6 +99,12 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
   flex: 1;
 }
 
+.about-text p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
 @media (max-width: 600px) {
   .about-intro {
     flex-direction: column;
