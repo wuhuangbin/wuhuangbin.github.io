@@ -71,6 +71,7 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
   .site-nav { gap: 17px; }
 }
 
+/* Header layout with profile photo */
 .header-main {
   display: flex;
   justify-content: space-between;
@@ -84,8 +85,8 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
 }
 
 .header-photo {
-  flex: 0 0 150px;
-  width: 150px;
+  flex: 0 0 225px;
+  width: 225px;
   margin: 0;
 }
 
@@ -102,14 +103,15 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
   margin-top: 6px;
 }
 
+/* Mobile layout */
 @media (max-width: 600px) {
   .header-main {
     gap: 15px;
   }
 
   .header-photo {
-    flex: 0 0 110px;
-    width: 110px;
+    flex: 0 0 165px;
+    width: 165px;
   }
 
   .header-photo figcaption {
