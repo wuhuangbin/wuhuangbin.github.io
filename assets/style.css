@@ -71,50 +71,37 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
   .site-nav { gap: 17px; }
 }
 
-/* Header layout with profile photo */
-.header-main {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 30px;
-}
 
-.header-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.header-photo {
+.site-header .header-main .header-photo {
   flex: 0 0 225px;
   width: 225px;
+  max-width: 225px;
   margin: 0;
 }
 
-.header-photo img {
-  width: 100%;
-  height: auto;
+.site-header .header-main .header-photo img {
   display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
 }
 
-.header-photo figcaption {
+.site-header .header-main .header-photo figcaption {
   font-size: 0.72rem;
   color: #777;
   line-height: 1.4;
   margin-top: 6px;
 }
 
-/* Mobile layout */
-@media (max-width: 600px) {
-  .header-main {
-    gap: 15px;
-  }
 
-  .header-photo {
+@media (max-width: 600px) {
+  .site-header .header-main .header-photo {
     flex: 0 0 165px;
     width: 165px;
+    max-width: 165px;
   }
 
-  .header-photo figcaption {
+  .site-header .header-main .header-photo figcaption {
     font-size: 0.65rem;
   }
 }
