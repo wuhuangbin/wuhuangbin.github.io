@@ -72,57 +72,43 @@ code { font-size: 0.88em; background: #f4f4f4; padding: 1px 4px; }
 }
 
 
-/* Header layout */
-.site-header .header-main {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 30px;
-  width: 100%;
+/* Personal photo gallery */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 20px;
 }
 
-.header-info {
-  flex: 1;
-  min-width: 0;
-}
-
-/* Header profile photo */
-.site-header .header-main .header-photo {
-  flex: 0 0 225px;
-  width: 225px;
-  max-width: 225px;
+.gallery-item {
   margin: 0;
 }
 
-.site-header .header-main .header-photo img {
+.gallery-item img {
   display: block;
   width: 100%;
-  max-width: none;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
 }
 
-.site-header .header-main .header-photo figcaption {
-  font-size: 0.72rem;
+.gallery-item figcaption {
+  font-size: 0.78rem;
   color: #777;
-  line-height: 1.4;
-  margin-top: 6px;
+  line-height: 1.5;
+  margin-top: 8px;
 }
 
-/* Mobile layout */
-@media (max-width: 600px) {
-  .site-header .header-main {
-    gap: 15px;
+/* Tablet */
+@media (max-width: 800px) {
+  .photo-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
 
-  .site-header .header-main .header-photo {
-    flex: 0 0 165px;
-    width: 165px;
-    max-width: 165px;
-  }
-
-  .site-header .header-main .header-photo figcaption {
-    font-size: 0.65rem;
+/* Mobile */
+@media (max-width: 500px) {
+  .photo-gallery {
+    grid-template-columns: 1fr;
   }
 }
